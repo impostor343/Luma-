@@ -64,6 +64,11 @@ android {
     buildConfig = true
   }
   testOptions { unitTests { isIncludeAndroidResources = true } }
+  bundle {
+    language {
+      enableSplit = false
+    }
+  }
   dependenciesInfo {
     includeInApk = false
     includeInBundle = true

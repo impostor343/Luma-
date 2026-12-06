@@ -242,13 +242,29 @@ class AlarmReceiver : BroadcastReceiver() {
 
 class AlarmBootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        val action = intent.action ?: return
+        if (action !in ALLOWED_ACTIONS) return
         val app = context.applicationContext as? LumaApplication ?: return
+        val pendingResult = goAsync()
         CoroutineScope(Dispatchers.IO).launch {
-            val allAlarms = app.database.alarmDao().getAll().filter { it.enabled }
-            allAlarms.forEach { alarm ->
-                LumaAlarmScheduler.scheduleAlarm(context, alarm)
+            try {
+                val allAlarms = app.database.alarmDao().getAll().filter { it.enabled }
+                allAlarms.forEach { alarm ->
+                    LumaAlarmScheduler.scheduleAlarm(context, alarm)
+                }
+            } finally {
+                pendingResult.finish()
             }
         }
+    }
+
+    companion object {
+        private val ALLOWED_ACTIONS = setOf(
+            Intent.ACTION_BOOT_COMPLETED,
+            Intent.ACTION_TIME_CHANGED,
+            Intent.ACTION_TIMEZONE_CHANGED,
+            Intent.ACTION_MY_PACKAGE_REPLACED
+        )
     }
 }
 

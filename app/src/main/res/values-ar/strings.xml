@@ -42,4 +42,6 @@
     <string name="privacy_notice_short">تبقى بياناتك الشخصية مخزنة محليًا على جهازك افتراضيًا. أنت تتحكم بالنسخ الاحتياطي وتفضيلات الإعلانات.</string>
     <string name="language_label">اللغة</string>
     <string name="ad_label_sponsored">ممول</string>
+    <string name="lock_app_title">فتح قفل LUMA</string>
+    <string name="lock_enter_pin">أدخل رمز PIN للمتابعة</string>
 </resources>

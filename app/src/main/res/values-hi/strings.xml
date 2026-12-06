@@ -42,4 +42,6 @@
     <string name="privacy_notice_short">आपका निजी डेटा डिफ़ॉल्ट रूप से आपके डिवाइस पर स्थानीय रूप से सुरक्षित रहता है। बैकअप और विज्ञापन प्राथमिकताएं आपके नियंत्रण में हैं।</string>
     <string name="language_label">भाषा</string>
     <string name="ad_label_sponsored">प्रायोजित</string>
+    <string name="lock_app_title">LUMA अनलॉक करें</string>
+    <string name="lock_enter_pin">आगे बढ़ने के लिए अपना PIN दर्ज करें</string>
 </resources>

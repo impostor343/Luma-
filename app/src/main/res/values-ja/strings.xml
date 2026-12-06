@@ -42,4 +42,6 @@
     <string name="privacy_notice_short">個人データはデフォルトで端末内にローカル保存されます。バックアップや広告設定はあなたが管理できます。</string>
     <string name="language_label">言語</string>
     <string name="ad_label_sponsored">スポンサー</string>
+    <string name="lock_app_title">LUMAのロックを解除</string>
+    <string name="lock_enter_pin">続行するにはPINを入力してください</string>
 </resources>

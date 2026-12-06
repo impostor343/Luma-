@@ -42,4 +42,6 @@
     <string name="privacy_notice_short">Vos données restent stockées localement sur votre appareil par défaut. Vous contrôlez les sauvegardes et préférences publicitaires.</string>
     <string name="language_label">Langue</string>
     <string name="ad_label_sponsored">Sponsorisé</string>
+    <string name="lock_app_title">Déverrouiller LUMA</string>
+    <string name="lock_enter_pin">Saisissez votre code PIN pour continuer</string>
 </resources>

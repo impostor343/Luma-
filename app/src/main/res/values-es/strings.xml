@@ -42,4 +42,6 @@
     <string name="privacy_notice_short">Tus datos personales se guardan localmente en tu dispositivo por defecto. Tú decides copias de seguridad y preferencias de anuncios.</string>
     <string name="language_label">Idioma</string>
     <string name="ad_label_sponsored">Patrocinado</string>
+    <string name="lock_app_title">Desbloquear LUMA</string>
+    <string name="lock_enter_pin">Introduce tu PIN para continuar</string>
 </resources>
